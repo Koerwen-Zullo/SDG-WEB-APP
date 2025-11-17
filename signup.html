@@ -1,0 +1,49 @@
+{% extends "base.html" %} {% block title %}Sign Up{% endblock %} {% block
+content %}
+
+<form action="/sign-up" method="post">
+  <h2 id="sign-up-title">Sign Up</h2>
+  <label for="first-name">First Name:</label><br />
+  <input
+    type="text"
+    id="first_name"
+    name="first_name"
+    placeholder="Koerwen"
+    required
+  /><br /><br />
+
+  <label for="middle-name">Middle Name:</label><br />
+  <input
+    type="text"
+    id="middle_name"
+    name="middle_name"
+    placeholder="Gadian"
+  /><br /><br />
+
+  <label for="last-name">Last Name:</label><br />
+  <input
+    type="text"
+    id="last_name"
+    name="last_name"
+    placeholder="Zullo"
+    required
+  /><br /><br />
+
+  <label for="email">Email Address:</label><br />
+  <input
+    type="email"
+    id="email"
+    name="email"
+    placeholder="koerwenzullo@gmail.com"
+    required
+  /><br /><br />
+
+  <label for="password">Password: </label><br />
+  <input type="password" id="password" name="password" required /><br /><br />
+
+  <label for="dob">Date of Birth:</label><br />
+  <input type="date" id="dob" name="dob" required /><br /><br />
+
+  <button type="submit">Sign Up</button>
+</form>
+{% endblock %}
