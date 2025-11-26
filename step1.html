@@ -1,0 +1,66 @@
+<!--test changes git-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAD-Report Page</title>
+    <link rel="stylesheet" href="styleR.css">
+    <link rel="icon" href="images/flood.png">
+    <!-- add <link rel="icon"> for FLAD system -->
+</head>
+
+<body>
+    <br><br><h2> "WELCOME TO FLAD" </h2>
+    <h3> Please fill in the requirements for each field. </h3>
+    <form>
+    <div class="box" id="box2">
+        <div class="box" id="box1">Step 1</div>
+        <br><label for="incidents"><b> Type of Incident: </b></label>
+        <select id="incidents" required>
+            <option>Damaged Canal</option>
+            <option>Damaged Roads, Bridges, or Railway</option>
+            <option>Failing Infrastructure</option>
+            <option>Missing People</option>
+            <option>Downed Utility Lines</option>
+            <option>Debris Accumulation</option>
+            <option>Mold Growth</option>
+            <option>Others...</option>
+        </select> <br>
+
+        <br><label for="date" ><b>Date of Incident: </b> </label>
+        <input type="date" id="date" required><br>
+
+        <br><label for="location"><b> Location of Incident: </b></label>
+        <input type="text", id="location" minlength="6" max="20" placeholder="St. Barangay, Batangas" required>
+
+    </div>
+
+    <br><br><br>
+    <div class="box" id="box2">
+        <div class="box" id="box1">Step 2</div>
+
+        <br><br><label for="file"><b> Insert Image: </b></label>
+        <input type="file" id="file" accept="image/png, image/jpeg" required><br><br>
+
+        <br><label for="description"><b> Description: </b></label>
+        <textarea id="description" rows="5" cols="30" placeholder="Leave your comment here..." required></textarea>
+
+    </div>
+
+    <br><br><div class="buttom-row">
+            <input type="reset"> 
+            <input type="submit">
+            <a href=""> <!-- add here link of next page-->
+            </a>
+        </div>
+    </form>
+
+</body>
+
+<footer>
+    <br>
+    &copy; copy right reserved 
+
+</footer>
+</html>
