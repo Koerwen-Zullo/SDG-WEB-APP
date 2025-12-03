@@ -1,0 +1,95 @@
+        body {
+            font-family: "Times New Roman";
+            background: #e8ecef;
+            margin: 0;
+        }
+        .navbar {
+            background: #0a2c05;
+            padding: 20px 50px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            font-size: 22px;
+        }
+        .profile-container {
+            width: 75%;
+            margin: 40px auto;
+            background: white;
+            padding: 40px 60px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            display: flex;
+            gap: 40px;
+        }
+        .profile-photo {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; 
+            padding-top: 50px;
+        }
+        .profile-photo img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 2px solid #777;
+        }
+        .profile-details {
+            width: 100%;
+        }
+        .profile-details h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ccc; 
+            padding-bottom: 10px;
+        }
+        .info-row {
+            display: flex;
+            align-items: center;
+            margin-top: 15px;
+            font-size: 18px;
+        }
+        .info-row label {
+            width: 160px; 
+            font-weight: bold;
+            margin-top: 0;
+            display: inline-block;
+        }
+        .display-value {
+            flex-grow: 1; 
+            padding: 10px 15px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            background: #f9f9f9; 
+            min-height: 20px;
+        }
+        button {
+            margin-top: 25px;
+            padding: 14px 25px;
+            background: #4d6965;
+            color: white;
+            border: none;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        button:hover {
+            background: #3c815a;
+        }
+        .no-data {
+            color: #777;
+            font-style: italic;
+        }
+        footer {
+            margin-top: 25px;
+            padding: 14px 25px;
+            color: rgb(12, 12, 12);
+            border: none;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        
