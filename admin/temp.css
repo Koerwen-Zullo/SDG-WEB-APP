@@ -7,20 +7,35 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  align-items: center;
   font-size: large;
   height: 60px;
   background-color: hsl(120, 68%, 33%);
   padding: 20px;
   box-shadow: 4px 2px 4px rgba(0, 0, 0, 0.1);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  z-index: 1000;
+}
+
+.wrapper {
+  display: flex;
+  margin-top: 100px;
 }
 
 .sidebar {
   width: 250px;
-  height: 100vh;
-  position: fixed;
   background-color: hsl(120, 67%, 25%);
   color: white;
   padding: 20px;
+
+  position: sticky;
+  top: 100px;
+  height: calc(100vh - 100px);
 }
 
 .sidebar a {
@@ -35,7 +50,7 @@ body {
 }
 
 .content {
-  margin-left: 300px;
+  flex: 1;
   padding: 20px;
 }
 
@@ -50,28 +65,38 @@ body {
   margin-bottom: 15px;
 }
 
+input[type="text"] {
+  font-size: 16px;
+  width: 300px;
+  height: 20px;
+}
+
 label {
   display: block;
   margin-bottom: 5px;
 }
 
 .button {
-  padding: 10px 15px;
+  padding: 15px 50px;
   border: none;
   background-color: #3498db;
   color: white;
   cursor: pointer;
   border-radius: 4px;
 }
+
 .button:hover {
   background-color: #2980b9;
 }
+
 .delete-button {
   background-color: #e74c3c;
 }
+
 .delete-button:hover {
   background-color: #c0392b;
 }
+
 .form-title {
   margin-top: 30px;
 }
