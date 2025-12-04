@@ -1,70 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <title>View Profile - FLAD System</title>
-    <link rel="stylesheet" href="view-prof.css">
-</head>
-<body>
-<header>
-    <div class="navbar">
-        <div>FLAD System</div>
-        <div>
-            <a href="#">HOME</a>
-            <a href="#">ABOUT</a>
-            <a href="#">CONTENT</a>
-            <a href="viewprofile.html">VIEW PROFILE</a>
-        </div>
-    </div>
-    </header>
-
+    <link rel="stylesheet" href="view-prof.css" />
+  </head>
+  <body>
     <div class="profile-container">
+      <div class="profile-photo">
+        <img
+          id="userPhoto"
+          src="https://cdn-icons-png.flaticon.com/512/848/848006.png"
+          alt="User Profile Photo"
+        />
+      </div>
 
-        <div class="profile-photo">
-            <img id="userPhoto" src="https://cdn-icons-png.flaticon.com/512/848/848006.png" alt="User Profile Photo">
+      <div class="profile-details">
+        <h2>USER PROFILE</h2>
+
+        <div class="info-row">
+          <label>Full Name:</label>
+          <div id="displayName" class="display-value"></div>
         </div>
 
-        <div class="profile-details">
+        <div class="info-row">
+          <label>Username:</label>
+          <div id="displayName" class="display-value"></div>
+        </div>
 
-            <h2>USER PROFILE</h2>
+        <div class="info-row">
+          <label>Email:</label>
+          <div id="displayEmail" class="display-value"></div>
+        </div>
 
-            <div class="info-row">
-                <label>Full Name:</label>
-                <div id="displayName" class="display-value"></div>
-            </div>
+        <div class="info-row">
+          <label>Contact Number:</label>
+          <div id="displayContact" class="display-value"></div>
+        </div>
 
-            <div class="info-row">
-                <label>Username:</label>
-                <div id="displayName" class="display-value"></div>
-            </div>
+        <div class="info-row">
+          <label>Address:</label>
+          <div id="displayAddress" class="display-value"></div>
+        </div>
 
-            <div class="info-row">
-                <label>Email:</label>
-                <div id="displayEmail" class="display-value"></div>
-            </div>
-
-            <div class="info-row">
-                <label>Contact Number:</label>
-                <div id="displayContact" class="display-value"></div>
-            </div>
-
-            <div class="info-row">
-                <label>Address:</label>
-                <div id="displayAddress" class="display-value"></div>
-            </div>
-            
-            <div id="button-prof"></div>
-                <a href="edit-prof1.html">
-                    <button>Edit Profile</button>
-                </a>
-                <a href="#">
-                    <button>Change Password</button>
-                </a>
-            </div>
+        <div id="button-prof"></div>
+        <a href="edit-prof1.html">
+          <button>Edit Profile</button>
+        </a>
+        <a href="#">
+          <button>Change Password</button>
+        </a>
+      </div>
     </div>
 
     <footer>
-        <h3>&copy;FLAD System 2025 | All right reserved.</h3>
+      <h3>&copy;FLAD System 2025 | All right reserved.</h3>
     </footer>
-</body>
+  </body>
 </html>
