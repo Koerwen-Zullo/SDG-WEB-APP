@@ -1,4 +1,4 @@
-CREATE TABLE "user" (
+CREATE TABLE user (
     id SERIAL PRIMARY KEY,
     profile_photo VARCHAR(255) DEFAULT 'default.png',
     first_name VARCHAR(255),
