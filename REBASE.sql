@@ -1,4 +1,4 @@
-CREATE TABLE user (
+CREATE TABLE User (
     id SERIAL PRIMARY KEY,
     profile_photo VARCHAR(255) DEFAULT 'default.png',
     first_name VARCHAR(255),
@@ -6,7 +6,7 @@ CREATE TABLE user (
     last_name VARCHAR(255),
     username VARCHAR(255) UNIQUE,
     email VARCHAR(255) UNIQUE,
-    contact_number VARCHAR(255) UNIQUE,
+    contact_number CHAR(11) UNIQUE,
     address VARCHAR(255),
     password VARCHAR(255),
     date_of_birth DATE,
