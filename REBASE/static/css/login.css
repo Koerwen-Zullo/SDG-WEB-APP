@@ -1,0 +1,70 @@
+/* === Body Background === */
+body {
+  background-image: linear-gradient(rgba(63, 85, 62, 0.7),rgba(77, 88, 73, 0.7)
+    ),
+    url("../images/rosario_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: "Times New Roman", serif;
+}
+
+/* === Form Container === */
+.login-form {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: rgba(230, 199, 199, 0.4); /* dark green overlay */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+
+/* === Form Title === */
+.form-title {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #000000; /* light green */
+}
+
+/* === Form Groups === */
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #000000; /* pale green */
+}
+
+.form-control {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #000000d0;
+  background-color: #ffffff; /* dark green input */
+  color: #0e0000;
+}
+
+/* === Submit Button === */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #27471b; /* green */
+  color: #000000;
+  font-family: inherit;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #397725;
+}

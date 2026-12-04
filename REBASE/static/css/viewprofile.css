@@ -1,0 +1,127 @@
+/* === Body & Navbar === */
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #3f553e; /* dark green base like register overlay */
+  margin: 0;
+}
+
+.navbar {
+  background-color: #1e3c1e; /* darker green navbar */
+  padding: 20px 50px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+}
+
+/* === Profile Container === */
+.profile-container {
+  display: flex;
+  flex-wrap: wrap; /* allows responsive layout on smaller screens */
+  align-items: flex-start;
+  gap: 40px; /* spacing between photo and details */
+  width: 75%;
+  margin: 40px auto;
+  background-color: rgba(230, 199, 199, 0.4); /* semi-transparent overlay */
+  padding: 40px 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  color: #000;
+}
+
+/* === Profile Photo Section === */
+.profile-photo {
+  flex: 0 0 180px; /* fixed width for circle */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.profile-photo img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 2px solid #000000d0;
+  object-fit: cover; /* ensure image fills the circle */
+  background-color: #f9f9f9; /* fallback for no image */
+}
+
+/* === Profile Details / Info Section === */
+.profile-details {
+  flex: 1; /* take remaining space */
+  min-width: 250px; /* prevent shrinking too much */
+  margin-left: 20px; /* spacing from profile picture */
+}
+
+.profile-details h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 10px;
+  margin-left: 0;
+  color: #000;
+}
+
+/* === Info Rows === */
+.info-row {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 18px;
+  margin-left: 0;
+}
+
+.info-row label {
+  width: 160px;
+  font-weight: bold;
+  margin-top: 0;
+  display: inline-block;
+  color: #000;
+}
+
+.display-value {
+  flex-grow: 1;
+  padding: 10px 15px;
+  border: 1px solid #000000d0; /* match register input border */
+  border-radius: 6px;
+  background: #ffffff; /* white input background like register */
+  min-height: 20px;
+  color: #000;
+}
+
+/* === Buttons === */
+button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  background: #4caf50; /* green like register form */
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: background-color 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+button:hover {
+  background: #66bb6a; /* hover effect */
+}
+
+/* === No Data Style === */
+.no-data {
+  color: #777;
+  font-style: italic;
+}
+
+/* === Responsive Adjustments === */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column; /* stack photo and details on small screens */
+    padding: 30px 20px;
+  }
+
+  .profile-details {
+    margin-left: 0; /* remove left spacing on stacked layout */
+  }
+}

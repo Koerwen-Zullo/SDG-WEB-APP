@@ -1,0 +1,77 @@
+{% extends "base.html" %} {% block title %}Sign Up{% endblock %} {% block
+content %}
+
+<div class="sdg-info-page2">
+  <h1>Sustainable Development Goals</h1>
+  <p>
+    The Sustainable Development Goals (SDG) are the set of 17 global objectives
+    to guide the countries in disaster control and preparedness.
+  </p>
+  <div id="sdg-list-img">
+    <a href="https://globalgoals.org/goals/1-no-poverty/">
+      <img src="static/images/sdg1.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/2-zero-hunger/">
+      <img src="static/images/sdg2.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/3-good-health-and-well-being/">
+      <img src="static/images/sdg3.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/4-quality-education/">
+      <img src="static/images/sdg4.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/5-gender-equality/">
+      <img src="static/images/sdg5.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/6-clean-water-and-sanitation/">
+      <img src="static/images/sdg6.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/7-affordable-and-clean-energy/">
+      <img src="static/images/sdg7.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/8-decent-work-and-economic-growth/">
+      <img src="static/images/sdg8.png" />
+    </a>
+    <a
+      href="https://globalgoals.org/goals/9-industry-innovation-and-infrastructure/"
+    >
+      <img src="static/images/sdg9.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/10-reduced-inequalities/">
+      <img src="static/images/sdg10.png" />
+    </a>
+    <a
+      href="https://globalgoals.org/goals/11-sustainable-cities-and-communities/"
+    >
+      <img src="static/images/sdg11.png" />
+    </a>
+    <a
+      href="https://globalgoals.org/goals/12-responsible-consumption-and-production/"
+    >
+      <img src="static/images/sdg12.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/13-climate-action/">
+      <img src="static/images/sdg13.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/14-life-below-water/">
+      <img src="static/images/sdg14.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/15-life-on-land/">
+      <img src="static/images/sdg15.png" />
+    </a>
+    <a
+      href="https://globalgoals.org/goals/16-peace-justice-and-strong-institutions/"
+    >
+      <img src="static/images/sdg16.png" />
+    </a>
+    <a href="https://globalgoals.org/goals/17-partnerships-for-the-goals/">
+      <img src="static/images/sdg17.png" />
+    </a>
+  </div>
+</div>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/sdglist.css') }}"
+/>
+
+{% endblock %}

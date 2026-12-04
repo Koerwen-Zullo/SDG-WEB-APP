@@ -1,0 +1,37 @@
+{% extends "admintemplates/adminbase.html" %} {% block title %}Rejected
+Reports{% endblock %} {% block content %}
+
+<h2>REBASE | Rejected Reports</h2>
+
+<div class="report-forum">
+  {% for report in reports %} {% if report.report_status == "Rejected" %}
+  <div class="report-item">
+    <div class="report-header">
+      {{ report.incident }} - <strong>{{ report.report_status }}</strong>
+    </div>
+    <div class="report-meta">
+      Report ID: {{ report.id }} | User: {{ report.user.full_name }} | Date: {{
+      report.date_of_incident }}
+    </div>
+    <div class="report-description">{{ report.description }}</div>
+    <a
+      href="{{ url_for('admin.view_report', report_id=report.id) }}"
+      class="view-link"
+    >
+      View Full Report
+    </a>
+  </div>
+  {% endif %} {% endfor %}
+</div>
+
+<!-- Stylesheets -->
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/admindashboard.css') }}"
+/>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/adminissuedreports.css') }}"
+/>
+
+{% endblock %}

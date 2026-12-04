@@ -1,0 +1,44 @@
+{% extends "admintemplates/adminbase.html" %} {% block title %}All Users{%
+endblock %} {% block content %}
+
+<h2>REBASE | All Users</h2>
+
+<div class="users-grid">
+  {% for user in users %}
+  <div class="user-card">
+    <div class="user-photo">
+      <img
+        src="{{ url_for('static', filename='images/' ~ user.profile_photo) }}"
+        alt="{{ user.full_name }}"
+        onerror="this.src='https://cdn-icons-png.flaticon.com/512/848/848006.png'"
+      />
+    </div>
+    <div class="user-info">
+      <h3>{{ user.full_name }}</h3>
+      <p><strong>Username:</strong> {{ user.username }}</p>
+      <p><strong>Email:</strong> {{ user.email }}</p>
+      <p><strong>Pending Reports:</strong> {{ user.pending_reports }}</p>
+      <p><strong>Successful Reports:</strong> {{ user.successful_reports }}</p>
+    </div>
+    <div class="user-actions">
+      <a
+        href="{{ url_for('admin.view_user', user_id=user.id) }}"
+        class="view-link"
+      >
+        <button type="button">View Profile</button>
+      </a>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/admindashboard.css') }}"
+/>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/adminalluser.css') }}"
+/>
+
+{% endblock %}

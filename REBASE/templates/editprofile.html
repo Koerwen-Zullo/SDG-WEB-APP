@@ -1,0 +1,143 @@
+{% extends "base.html" %} {% block title %}Edit Profile{% endblock %} {% block
+content %}
+
+<form
+  method="POST"
+  action="{{ url_for('views.editProfile') }}"
+  enctype="multipart/form-data"
+>
+  <div class="profile-container">
+    <!-- Profile Photo Section -->
+    <div class="profile-photo">
+      <div class="profile-picture-container">
+        <img id="profile_img" src="{% if current_user.profile_photo !=
+        "default.png" %}{{ url_for('static', filename='images/' ~
+        current_user.profile_photo) }}{% else
+        %}https://cdn-icons-png.flaticon.com/512/848/848006.png{% endif %}"
+        alt="User Photo" />
+      </div>
+      <div class="upload-btn-wrapper">
+        <label for="file_upload">Upload Photo</label>
+        <input
+          type="file"
+          id="file_upload"
+          name="profile_photo"
+          accept="image/jpeg, image/png"
+        />
+      </div>
+    </div>
+
+    <!-- Profile Details Form -->
+    <div class="profile-details">
+      <h2>EDIT PROFILE</h2>
+
+      <div class="info-row">
+        <label>First Name:</label>
+        <input
+          type="text"
+          name="first_name"
+          value="{{ current_user.first_name }}"
+          placeholder="Enter first name"
+          required
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Middle Name:</label>
+        <input
+          type="text"
+          name="middle_name"
+          value="{{ current_user.middle_name }}"
+          placeholder="Enter middle name"
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Last Name:</label>
+        <input
+          type="text"
+          name="last_name"
+          value="{{ current_user.last_name }}"
+          placeholder="Enter last name"
+          required
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Username:</label>
+        <input
+          type="text"
+          name="username"
+          value="{{ current_user.username }}"
+          placeholder="Enter username"
+          required
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Email:</label>
+        <input
+          type="text"
+          name="email"
+          value="{{ current_user.email }}"
+          placeholder="Enter email"
+          required
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Contact Number:</label>
+        <input
+          type="text"
+          name="contact_number"
+          value="{{ current_user.contact_number }}"
+          placeholder="Enter contact number"
+          required
+        />
+      </div>
+
+      <div class="info-row">
+        <label>Address:</label>
+        <input
+          type="text"
+          name="address"
+          value="{{ current_user.address }}"
+          placeholder="Enter address"
+          required
+        />
+      </div>
+
+      <div id="button-edit" style="margin-top: 30px">
+        <button type="submit" class="btn">Save Changes</button>
+        <a href="{{ url_for('views.profile') }}">
+          <button type="button" class="btn cancel-btn">Cancel</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</form>
+<style>
+  body {
+    background-image: linear-gradient(
+        rgba(63, 85, 62, 0.7),
+        rgba(77, 88, 73, 0.7)
+      ),
+      url("{{ url_for('static', filename='images/rosario_bg.jpg') }}");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/home.css') }}"
+/>
+
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/editprofile.css') }}"
+/>
+<script src="{{ url_for('static', filename='js/uploadpfp.js') }}"></script>
+
+{% endblock %}

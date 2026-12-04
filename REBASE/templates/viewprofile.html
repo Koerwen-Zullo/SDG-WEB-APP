@@ -1,0 +1,104 @@
+{% extends "base.html" %} {% block title %}View Profile{% endblock %} {% block
+content %}
+
+<div class="profile-container">
+  <!-- Profile Photo -->
+  <div class="profile-photo">
+    {% if current_user.profile_photo != "default.png" %}
+    <img
+      id="userPhoto"
+      src="{{ url_for('static', filename='images/' ~ current_user.profile_photo) }}"
+      alt="User Profile Photo"
+    />
+    {% else %}
+    <img
+      id="userPhoto"
+      src="https://cdn-icons-png.flaticon.com/512/848/848006.png"
+      alt="User Profile Photo"
+    />
+    {% endif %}
+  </div>
+
+  <!-- Profile Details -->
+  <div class="profile-details">
+    <h2>USER PROFILE</h2>
+
+    <div class="info-row">
+      <label>Full Name:</label>
+      <div id="displayName" class="display-value">
+        {{ current_user.full_name.title() }}
+      </div>
+    </div>
+
+    <div class="info-row">
+      <label>Username:</label>
+      <div id="displayUsername" class="display-value">
+        {{ current_user.username.title() }}
+      </div>
+    </div>
+
+    <div class="info-row">
+      <label>Email:</label>
+      <div id="displayEmail" class="display-value">
+        {{ current_user.email }}
+      </div>
+    </div>
+
+    <div class="info-row">
+      <label>Contact Number:</label>
+      <div id="displayContact" class="display-value">
+        {{ current_user.contact_number }}
+      </div>
+    </div>
+
+    <div class="info-row">
+      <label>Address:</label>
+      <div id="displayAddress" class="display-value">
+        {{ current_user.address.title() }}
+      </div>
+    </div>
+
+    <!-- Report Stats -->
+    <div class="info-row">
+      <label>Pending Reports:</label>
+      <div id="displayPendingReports" class="display-value">
+        {{ current_user.pending_reports }}
+      </div>
+    </div>
+
+    <div class="info-row">
+      <label>Successful Reports:</label>
+      <div id="displaySuccessfulReports" class="display-value">
+        {{ current_user.successful_reports }}
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div id="button-prof">
+      <a href="{{ url_for('views.editProfile') }}">
+        <button>Edit Profile</button>
+      </a>
+      <a href="{{ url_for('auth.changePassword') }}">
+        <button>Change Password</button>
+      </a>
+    </div>
+  </div>
+</div>
+<style>
+  body {
+    background-image: linear-gradient(
+        rgba(63, 85, 62, 0.7),
+        rgba(77, 88, 73, 0.7)
+      ),
+      url("{{ url_for('static', filename='images/rosario_bg.jpg') }}");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/viewprofile.css') }}"
+/>
+{% endblock %}

@@ -1,0 +1,72 @@
+{% extends "admintemplates/adminbase.html" %} {% block title %}View User{%
+endblock %} {% block content %}
+
+<h2 class="page-title">User Profile</h2>
+
+<div class="user-profile">
+  <!-- LEFT: Avatar -->
+  <div class="user-avatar">
+    <div class="user-photo">
+      <img
+        src="{{ url_for('static', filename='images/' ~ user.profile_photo) }}"
+        alt="{{ user.full_name }}"
+        onerror="this.src='https://cdn-icons-png.flaticon.com/512/848/848006.png'"
+      />
+    </div>
+  </div>
+
+  <!-- RIGHT: User Info -->
+  <div class="user-info">
+    <div class="info-row">
+      <span class="label">Full Name:</span>
+      <span class="value">{{ user.full_name }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Username:</span>
+      <span class="value">{{ user.username }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Email:</span>
+      <span class="value">{{ user.email }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Contact Number:</span>
+      <span class="value">{{ user.contact_number }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Address:</span>
+      <span class="value">{{ user.address }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Date of Birth:</span>
+      <span class="value">{{ user.date_of_birth.strftime('%B %d, %Y') }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Pending Reports:</span>
+      <span class="value">{{ user.pending_reports }}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Successful Reports:</span>
+      <span class="value">{{ user.successful_reports }}</span>
+    </div>
+  </div>
+</div>
+
+<!-- Stylesheets -->
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/admindashboard.css') }}"
+/>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/adminviewuserprofile.css') }}"
+/>
+
+{% endblock %}

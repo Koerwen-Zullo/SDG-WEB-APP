@@ -1,0 +1,29 @@
+.report-forum {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-item {
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.report-item:hover {
+  background-color: #f0f4f8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.report-header {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.report-meta {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 4px;
+}

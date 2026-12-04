@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}REBASE | Admin Dashboard{% endblock %}</title>
+    <link
+      rel="icon"
+      type="image/jpg"
+      href="{{ url_for('static', filename='images/favicon.jpg') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='admindashboard.css') }}"
+    />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <img
+          src="{{ url_for('static', filename='images/sdglogo.png') }}"
+          alt="SDG Logo"
+        />
+        <h3>REBASE</h3>
+      </div>
+      <h3>| Admin Dashboard</h3>
+    </header>
+
+    <div class="wrapper">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar">
+        <h2 class="sidebar-title">Admin</h2>
+        <a href="{{ url_for('admin.home') }}">Dashboard</a>
+        <a href="{{ url_for('admin.pending_reports') }}">Pending Reports</a>
+        <a href="{{ url_for('admin.rejected_reports') }}">Rejected Reports</a>
+        <a href="{{ url_for('admin.accepted_reports') }}">Accepted Reports</a>
+        <a href="{{ url_for('admin.all_users') }}">Manage Users</a>
+        <a href="{{ url_for('auth.logout') }}">Logout</a>
+      </nav>
+
+      <!-- Main Content Area -->
+      <main class="content">{% block content %}{% endblock %}</main>
+    </div>
+  </body>
+</html>

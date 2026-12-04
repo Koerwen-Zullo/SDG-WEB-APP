@@ -1,0 +1,254 @@
+@import url("https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-image: linear-gradient(
+      rgba(63, 85, 62, 0.7),
+      rgba(77, 88, 73, 0.7)
+    ),
+    url(images/rosario_bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Times New Roman", serif;
+}
+
+/*HEADER*/
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 80px;
+  border-bottom: 1px solid #333333;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #27471b;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 45px;
+  width: 45px;
+}
+
+.logo span {
+  color: rgb(255, 255, 255);
+  font-size: 1.5rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.main-nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: none;
+  padding: 8px 0px;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+}
+
+.main-nav a::after {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 6px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  border-radius: 360px;
+  background-color: rgb(255, 255, 255);
+  transition: width 0.7s ease;
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+.main-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 85px);
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+/* STYLING TITLE */
+.section-title {
+  font-size: 6em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #eee;
+  text-shadow: #000000 1px 1px 10px;
+  margin-bottom: 20px;
+  margin-top: 150px;
+  font-family: inherit;
+}
+
+/* DEV photo gallery Layout */
+.photo-gallery {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  width: 100%;
+}
+
+/* Image Styling (Adjusted for Gallery)*/
+.image-card {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  transform: scale(1);
+  transition: transform 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.9);
+  overflow: hidden;
+}
+
+.image-card:hover {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px 10px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.image-card:hover img {
+  transform: scale(1.03);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  opacity: 0;
+  background: transparent;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+/* Developer Info Block - NEW STYLES */
+.developer-info {
+  padding: 15px 10px;
+  text-align: center;
+  color: #333;
+  transition: transform 0.3s ease;
+}
+
+.developer-info h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.15em;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+  line-height: 1.2;
+  color: #27471b;
+}
+
+.developer-info .school {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.75em;
+  font-weight: 500;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.developer-info .contact-info {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9em;
+  margin: 5px 0;
+}
+
+.developer-info .contact-info a {
+  color: #27471b;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.developer-info .contact-info a:hover {
+  color: #555;
+  text-decoration: underline;
+}
+
+.developer-info .contact-info i {
+  margin-right: 5px;
+  color: #27471b;
+}
+
+/*Team Description Text Styling*/
+.team-description {
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+  color: #f5f5f5;
+  font-family: inherit;
+  font-size: 1.2em;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  text-shadow: #000000 4px 4px 10px, #000000 -4px -4px 10px;
+}
+
+/*FOOTER*/
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 0;
+  background-color: #27471b;
+  color: #ffffff;
+  margin-top: 170px;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  color: #86cf5f;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #3fbd97;
+}
+
+.copyright {
+  font-size: 16.5px;
+  opacity: 0.8;
+}

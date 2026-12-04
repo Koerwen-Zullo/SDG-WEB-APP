@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+
+/* === Body & Navbar === */
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #553e3e; /* dark green overlay like register */
+  margin: 0;
+}
+
+.navbar {
+  background-color: #1e3c1e; /* darker green navbar */
+  padding: 20px 50px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+}
+
+/* === Profile Container === */
+.profile-container {
+  display: flex;
+  flex-wrap: wrap; /* allows responsive layout */
+  align-items: flex-start;
+  gap: 40px; /* space between photo and form */
+  width: 75%;
+  margin: 40px auto;
+  background-color: rgba(230, 199, 199, 0.4); /* semi-transparent overlay */
+  padding: 40px 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  color: #000;
+}
+
+/* === Profile Photo Section === */
+.profile-photo {
+  flex: 0 0 180px; /* fixed width for circle */
+  display: flex;
+  flex-direction: column; /* stack image and upload button vertically */
+  align-items: center;
+  gap: 15px; /* space between circle and upload button */
+}
+
+.profile-picture-container {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%; /* perfect circle */
+  overflow: hidden; /* image fits inside circle */
+  background-color: #f9f9f9; /* fallback background */
+  border: 2px solid #000000d0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-picture-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* fill circle without distortion */
+}
+
+/* === Upload Button (outside circle) === */
+.upload-btn-wrapper {
+  width: 100%; /* full width of container */
+  text-align: center;
+}
+
+.upload-btn-wrapper label {
+  background-color: #4caf50; /* green like register button */
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+.upload-btn-wrapper label:hover {
+  background-color: #66bb6a;
+}
+
+.upload-btn-wrapper input[type="file"] {
+  display: none; /* hide native file input */
+}
+
+/* === Profile Details / Form Section === */
+.profile-details {
+  flex: 1; /* take remaining space */
+  min-width: 300px; /* prevent shrinking too much */
+}
+
+.profile-details h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 10px;
+  color: #000;
+}
+
+/* === Info Rows === */
+.info-row {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.info-row label {
+  width: 160px;
+  font-weight: bold;
+  display: inline-block;
+  color: #000;
+}
+
+.display-value,
+input[type="text"] {
+  flex-grow: 1;
+  padding: 10px 15px;
+  border: 1px solid #000000d0; /* dark border like register */
+  border-radius: 6px;
+  background: #ffffff; /* white input background */
+  min-height: 20px;
+  color: #000;
+}
+
+/* === Buttons === */
+button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  background: #4caf50; /* green like register */
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+button:hover {
+  background: #66bb6a; /* hover effect like register */
+}
+
+/* === No Data Style === */
+.no-data {
+  color: #777;
+  font-style: italic;
+}
+
+/* === Footer === */
+footer {
+  margin-top: 25px;
+  padding: 14px 25px;
+  color: rgb(12, 12, 12);
+  font-size: 18px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* === Responsive Adjustments === */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column; /* stack photo and form on small screens */
+    padding: 30px 20px;
+  }
+
+  .profile-details {
+    margin-left: 0; /* remove extra margin on small screens */
+  }
+
+  input[type="text"] {
+    width: 100%; /* full width on mobile */
+  }
+}

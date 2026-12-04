@@ -1,0 +1,90 @@
+/* === Body Background (same as reference) === */
+body {
+  background-image: linear-gradient(
+      rgba(63, 85, 62, 0.7),
+      rgba(77, 88, 73, 0.7)
+    ),
+    url("../images/rosario_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: "Times New Roman", serif;
+}
+
+/* === Form Container === */
+form {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: rgba(230, 199, 199, 0.4);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-family: inherit;
+}
+
+/* === Form Title === */
+#report-incident-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #000000;
+}
+
+/* === Form Groups === */
+form div {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* === Inputs & Textareas === */
+form input[type="text"],
+form input[type="date"],
+form select,
+form textarea,
+form input[type="file"] {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #000000d0;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* === File Preview === */
+#preview {
+  max-width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* === Submit Button === */
+form .btn-submit,
+form input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.3s ease;
+}
+
+form .btn-submit:hover,
+form input[type="submit"]:hover {
+  background-color: #66bb6a;
+}

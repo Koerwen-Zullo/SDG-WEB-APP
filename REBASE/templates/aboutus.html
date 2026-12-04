@@ -1,0 +1,61 @@
+{% extends "base.html" %} {% block title %}About Us{% endblock %} {% block
+content %}
+
+<div class="home-about-section" id="about-section">
+  <h2>About Us</h2>
+  <div id="about-content-wrapper">
+    <div class="about-paragraph">
+      <p>
+        In this web application, we contribute to SDG 11: Sustainable Cities and
+        Communities & SDG 13: Climate Action for Barangay Namunga, Rosario,
+        Batangas. This system aims to empower and encourage a resilient
+        community, helping combat challenges and impacts of climate change. We
+        ensure community safety and provide assistance in achieving better
+        settlements, disaster awareness, and readiness by monitoring incident
+        reports.
+      </p>
+    </div>
+    <div class="about-paragraph">
+      <p>
+        The development of REBASE addresses these challenges by providing an
+        efficient, manageable, and organized reporting system for residents of
+        Brgy. Namunga, Rosario, Batangas. This application allows residents to
+        keep government officials updated on frequent disasters, hazards, and
+        issues. This collaborative approach helps officials maintain the area
+        better and encourages community engagement between residents and
+        authorities.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div
+  id="test"
+  style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  "
+>
+  <!-- Stylesheets -->
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/home.css') }}"
+  />
+
+  <style>
+    body {
+      background-image: linear-gradient(
+          rgba(63, 85, 62, 0.7),
+          rgba(77, 88, 73, 0.7)
+        ),
+        url("{{ url_for('static', filename='images/rosario_bg.jpg') }}");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+    }
+  </style>
+  {% endblock %}
+</div>

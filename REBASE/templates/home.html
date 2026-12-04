@@ -1,0 +1,157 @@
+{% extends "base.html" %} {% block title %}Home{% endblock %} {% block content
+%}
+ <main>
+        <div class="hero-text-container">
+            <h1>REBASE: Resilient & Environmental Barangay <br>Assistance for Sustainability and Emergencies</h1>
+            <h2>Monitoring and Filing Report System for Brgy.‘Namunga Rosario Batangas’</h2>
+        </div>
+        <div class="home-about-section" id="about-section">
+            <h2>About Us</h2>
+            <div id="about-content-wrapper">
+                <div class="about-paragraph">
+                    <p>In this web application, We are to contribute to SDG 11: Sustainable Cities and Communities & SDG 13: Climate Action for Barangay Namunga Rosario Batangas. This system aims to empower and encourage a resilient community combatting challenges and impacts of climate change. We are to ensure the safety of the community and provide assistance in achieving better settlements, disaster awareness and readiness by monitoring incident reports within the community. </p>
+                </div>
+                <div class="about-paragraph">
+                    <p>The development of REBASE solves the challenges by providing efficient, manageable, and organized reporting system to the residents of Brgy. Namunga Rosario Batangas. This application allows the residence to keep government officials updated and aware of the frequent disasters, hazards, and issues within the area, in this collaborative action it will help the officials to have a better maintenance over the area and encourage community engagement between the residents and officials.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="services-title" id="services-section"><h2>Services</h2></div>
+
+        <aside>
+            <div class="sdg-info">
+                <h2 id="headersdg">Sustainable Development Goals</h2>
+                <p>The Sustainable Development Goals (SDG) are the set of 17 global objectives to guide the countries in disaster control and preparedness.</p>
+                <div id="sdg-list">
+                <ul>
+                    <li>SDG 1: No Poverty</li>
+                    <li>SDG 2: Zero Hunger</li>
+                    <li>SDG 3: Good Health and Well-Being</li>
+                    <li>SDG 4: Quality Education</li>
+                    <li>SDG 5: Gender Equality</li>
+                    <li>SDG 6: Clean Water and Sanitation....</li>
+                </ul>
+                <div id="learnmore-button">
+                    <a href="{{ url_for('views.sdgList') }}" title="Goes to SDG Info">
+                        <button>Learn More</button>
+                    </a>
+            </div>
+            </div>
+        </aside>
+        <section>
+            <div class="hotline">
+                <h2 id="hotlineheader">Emergency Hotlines</h2>
+                <p>Emergency Hotlines for quick reponse to possible emergencies.</p>
+                <ul>
+                    <li>911 - Emergency Hotlines</a></li>
+                    <li>143 - Red Cross</a></li>
+                    <li>117 - Police Hotline</a></li>
+                    <li>756 0127 - CDRRMO Lipa</a></li>
+                    <li>09156024435 - Fire Station Rosario</a></li>
+                </ul>
+            </div>
+            <br>
+        </section>
+        <article>
+            <div class="reportbutton">
+                <h2>Submit a Flood Report</h2>
+                <a href="{{ url_for('views.report') }}">        
+                    <button>Report An Incident</button>
+                </a>
+                <p style="text-align: justify;">To alert local authorities to a new or ongoing incident, please proceed. Your report, including accurate location and incident details, is crucial for a prompt response. By submitting this form, you are providing first-hand information that emergency services rely on to understand the scope and severity of the incident. This information allows for the efficient allocation of resources and personnel to the areas that need it most.</p>
+            </div>
+        </article>
+        <div class="header-spacer"></div>
+    
+    <div class="main-content-wrapper">
+        
+        <h2 class="section-title">DEVELOPERS</h2>
+        <p class="team-description">
+            This project is a testament to what a dedicated team can accomplish. We extend our sincerest thanks to the developers listed below. Their collaborative spirit, technical expertise, and relentless pursuit of excellence were the keys to transforming our vision into this final project.</p>
+
+        <div class="photo-gallery">
+            
+            <div class="image-card">
+                <img src="{{ url_for('static', filename='images/p1.jpg') }}" alt="Developer 1">
+                <div class="overlay"></div> <div class="developer-info">
+                    <h3>KOERWEN G. ZULLO</h3>
+                    <p class="school">BATANGAS STATE UNIVERSITY-LIPA CAMPUS</p>
+                    <p class="contact-info">
+                        <a href="mailto:koerwenzullo@gmail.com"><i class="fas fa-envelope"></i> koerwenzullo@gmail.com</a>
+                    </p>
+                    <p class="contact-info">
+                        <a href="tel:+639637679856"><i class="fas fa-phone"></i> +63 963 767 9856</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="image-card">
+                <img src="{{ url_for('static', filename='images/p2.jpg') }}" alt="Developer 2">
+                <div class="overlay"></div> <div class="developer-info">
+                    <h3>HANNAH MARIE B. CUEVAS </h3>
+                    <p class="school">BATANGAS STATE UNIVERSITY-LIPA CAMPUS</p>
+                    <p class="contact-info">
+                        <a href="mailto:han.mri1204@gmail.com"><i class="fas fa-envelope"></i> han.mri1204@gmail.com</a>
+                    </p>
+                    <p class="contact-info">
+                        <a href="tel:+639686272010"><i class="fas fa-phone"></i> +63 968 627 2010</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="image-card">
+                <img src="{{ url_for('static', filename='images/p3.jpg') }}" alt="Developer 3">
+                <div class="overlay"></div> <div class="developer-info">
+                    <h3>MAICA V. DEL ROSARIO</h3>
+                    <p class="school">BATANGAS STATE UNIVERSITY-LIPA CAMPUS</p>
+                    <p class="contact-info">
+                        <a href="mailto:dmaicaangela@gmail.com"><i class="fas fa-envelope"></i> dmaicaangela@gmail.com</a>
+                    </p>
+                    <p class="contact-info">
+                        <a href="tel:+639914048724"><i class="fas fa-phone"></i> +63 991 404 8724</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="image-card">
+                <img src="{{ url_for('static', filename='images/p4.jpg') }}" alt="Developer 4">
+                <div class="overlay"></div> <div class="developer-info">
+                    <h3>ANGEL C. DINGLASAN</h3>
+                    <p class="school">BATANGAS STATE UNIVERSITY-LIPA CAMPUS</p>
+                    <p class="contact-info">
+                        <a href="mailto:angelcamatadinglasan@gmail.com"><i class="fas fa-envelope"></i> angeldinglasan@gmail.com</a>
+                    </p>
+                    <p class="contact-info">
+                        <a href="tel:+639268065006"><i class="fas fa-phone"></i> +63 926 806 5006</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    </main>
+    <link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/home.css') }}"
+/>
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/developers.css') }}"
+/>
+<style>
+body {
+  background-image: linear-gradient(
+      rgba(63, 85, 62, 0.7),
+      rgba(77, 88, 73, 0.7)
+    ),
+    url("{{ url_for('static', filename='images/rosario_bg.jpg') }}");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+</style>
+{% endblock %}

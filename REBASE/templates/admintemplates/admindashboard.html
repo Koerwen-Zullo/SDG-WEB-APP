@@ -1,0 +1,40 @@
+{% extends "admintemplates/adminbase.html" %} {% block title %}Home{% endblock
+%} {% block content %}
+
+<div class="content" id="dashboard">
+  <div class="overview">
+    <h2>REBASE | Web App Activities</h2>
+
+    <div class="card">
+      <h3>Issued Reports:</h3>
+      <div class="issued-number">{{ issued_reports_count }}</div>
+    </div>
+
+    <div class="card">
+      <h3>Pending Reports:</h3>
+      <div class="pending-number">{{ pending_reports_count }}</div>
+    </div>
+
+    <div class="card">
+      <h3>Rejected Reports:</h3>
+      <div class="rejected-number">{{ rejected_reports_count }}</div>
+    </div>
+
+    <div class="card">
+      <h3>Accepted Reports:</h3>
+      <div class="accepted-number">{{ accepted_reports_count }}</div>
+    </div>
+
+    <div class="card">
+      <h3>Total Users:</h3>
+      <div class="users-total">{{ total_users_count }}</div>
+    </div>
+  </div>
+</div>
+
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/admindashboard.css') }}"
+/>
+
+{% endblock %}
